@@ -1,5 +1,7 @@
 # CreatorLoop
 
+![CreatorLoop: local creators, real customers](public/og.png)
+
 Local creators, real customers. CreatorLoop connects Goa businesses (cafés, restaurants, hotels, shops) with local creators who make reels for them. AI writes the briefs, suggests creators, plans the calendar and sums up each month; people shoot, edit and decide.
 
 Installable web app (PWA). Wrap for Google Play with Capacitor once there are paying clients.
